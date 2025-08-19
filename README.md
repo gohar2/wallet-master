@@ -57,8 +57,8 @@ Before running this application, you'll need:
 ### 1. Clone and Setup
 
 ```bash
-git clone <repository-url>
-cd zerodev-dapp
+git clone https://github.com/gohar2/wallet-master
+cd wallet-master
 ```
 
 ### 2. Backend Setup
@@ -169,6 +169,3 @@ MIT License - see LICENSE file for details
 4. Push to the branch
 5. Create a Pull Request
 
----
-
-For questions or support, please create an issue in the repository.
